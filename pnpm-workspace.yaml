@@ -1,0 +1,4 @@
+# pnpm 10+ 默认不执行依赖的 install/postinstall 脚本，这里显式放行所需构建脚本
+allowBuilds:
+  '@swc/core': true
+  esbuild: true

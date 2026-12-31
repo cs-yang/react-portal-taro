@@ -1,0 +1,56 @@
+{
+  "name": "react-portal-taro",
+  "version": "1.0.0",
+  "description": "Taro 4 全局 Portal 与弹窗工具：PortalHost / modal.show / showModal",
+  "license": "MIT",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "AGENTS.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "taro",
+    "miniprogram",
+    "portal",
+    "modal"
+  ],
+  "scripts": {
+    "build": "pnpm run clean && tsc -p tsconfig.build.json",
+    "clean": "node -e \"require('node:fs').rmSync('dist', { recursive: true, force: true })\"",
+    "prepublishOnly": "pnpm run build",
+    "build:watch": "tsc -p tsconfig.build.json --watch",
+    "typecheck": "tsc --noEmit -p tsconfig.build.json"
+  },
+  "peerDependencies": {
+    "@tarojs/runtime": "^4.0.0",
+    "@tarojs/taro": "^4.0.0",
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "devDependencies": {
+    "@tarojs/runtime": "4.3.3",
+    "@tarojs/taro": "4.3.3",
+    "@types/react": "^18.0.0",
+    "typescript": "^5.4.5"
+  },
+  "author": "csyang",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cs-yang/react-portal-taro.git"
+  },
+  "homepage": "https://github.com/cs-yang/react-portal-taro#readme",
+  "bugs": {
+    "url": "https://github.com/cs-yang/react-portal-taro/issues"
+  }
+}
